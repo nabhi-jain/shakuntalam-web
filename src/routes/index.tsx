@@ -330,12 +330,13 @@ function Index() {
                     About Us
                   </Link>
                 </li>
-                <li>
+                
+                 <li>
                   <Link
-                    className="hover:text-primary hover:underline"
-                    to="/refund-policy"
+                    className="hover:text-primary cursor-pointer hover:underline"
+                    to="/rbi-registration-certificate"
                   >
-                    Refund Policy
+                    RBI Registration – Certificate of Registration
                   </Link>
                 </li>
               </ul>
@@ -372,10 +373,18 @@ function Index() {
                 </li>
                 <li>
                   <Link
-                    className="hover:text-primary cursor-pointer hover:underline"
-                    to="/rbi-registration-certificate"
+                    className="hover:text-primary hover:underline"
+                    to="/grievance-redressal-policy"
                   >
-                    RBI Registration – Certificate of Registration
+                    Grievance Redressal Policy
+                  </Link>
+                </li>
+               <li>
+                  <Link
+                    className="hover:text-primary hover:underline"
+                    to="/refund-policy"
+                  >
+                    Refund Policy
                   </Link>
                 </li>
               </ul>

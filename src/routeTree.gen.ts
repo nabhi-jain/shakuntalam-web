@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutUsRouteImport } from './routes/about-us'
+import { Route as GrievanceRedressalPolicyRouteImport } from './routes/grievance-redressal-policy'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RbiRegistrationCertificateRouteImport } from './routes/rbi-registration-certificate'
 import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
@@ -27,6 +28,12 @@ const AboutUsRoute = AboutUsRouteImport.update({
   path: '/about-us',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GrievanceRedressalPolicyRoute =
+  GrievanceRedressalPolicyRouteImport.update({
+    id: '/grievance-redressal-policy',
+    path: '/grievance-redressal-policy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
@@ -57,6 +64,7 @@ const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
+  '/grievance-redressal-policy': typeof GrievanceRedressalPolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/rbi-registration-certificate': typeof RbiRegistrationCertificateRoute
   '/refund-policy': typeof RefundPolicyRoute
@@ -66,6 +74,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
+  '/grievance-redressal-policy': typeof GrievanceRedressalPolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/rbi-registration-certificate': typeof RbiRegistrationCertificateRoute
   '/refund-policy': typeof RefundPolicyRoute
@@ -76,6 +85,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
+  '/grievance-redressal-policy': typeof GrievanceRedressalPolicyRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/rbi-registration-certificate': typeof RbiRegistrationCertificateRoute
   '/refund-policy': typeof RefundPolicyRoute
@@ -87,6 +97,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about-us'
+    | '/grievance-redressal-policy'
     | '/privacy-policy'
     | '/rbi-registration-certificate'
     | '/refund-policy'
@@ -96,6 +107,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about-us'
+    | '/grievance-redressal-policy'
     | '/privacy-policy'
     | '/rbi-registration-certificate'
     | '/refund-policy'
@@ -105,6 +117,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about-us'
+    | '/grievance-redressal-policy'
     | '/privacy-policy'
     | '/rbi-registration-certificate'
     | '/refund-policy'
@@ -115,6 +128,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
+  GrievanceRedressalPolicyRoute: typeof GrievanceRedressalPolicyRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RbiRegistrationCertificateRoute: typeof RbiRegistrationCertificateRoute
   RefundPolicyRoute: typeof RefundPolicyRoute
@@ -136,6 +150,13 @@ declare module '@tanstack/react-router' {
       path: '/about-us'
       fullPath: '/about-us'
       preLoaderRoute: typeof AboutUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/grievance-redressal-policy': {
+      id: '/grievance-redressal-policy'
+      path: '/grievance-redressal-policy'
+      fullPath: '/grievance-redressal-policy'
+      preLoaderRoute: typeof GrievanceRedressalPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy-policy': {
@@ -179,6 +200,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
+  GrievanceRedressalPolicyRoute: GrievanceRedressalPolicyRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RbiRegistrationCertificateRoute: RbiRegistrationCertificateRoute,
   RefundPolicyRoute: RefundPolicyRoute,
