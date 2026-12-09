@@ -10,43 +10,116 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutUsRouteImport } from './routes/about-us'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as RbiRegistrationCertificateRouteImport } from './routes/rbi-registration-certificate'
 import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
+import { Route as RiskGradationPolicyRouteImport } from './routes/risk-gradation-policy'
+import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutUsRoute = AboutUsRouteImport.update({
+  id: '/about-us',
+  path: '/about-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RbiRegistrationCertificateRoute =
+  RbiRegistrationCertificateRouteImport.update({
+    id: '/rbi-registration-certificate',
+    path: '/rbi-registration-certificate',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const RefundPolicyRoute = RefundPolicyRouteImport.update({
   id: '/refund-policy',
   path: '/refund-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RiskGradationPolicyRoute = RiskGradationPolicyRouteImport.update({
+  id: '/risk-gradation-policy',
+  path: '/risk-gradation-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
+  id: '/terms-and-conditions',
+  path: '/terms-and-conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about-us': typeof AboutUsRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/rbi-registration-certificate': typeof RbiRegistrationCertificateRoute
   '/refund-policy': typeof RefundPolicyRoute
+  '/risk-gradation-policy': typeof RiskGradationPolicyRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about-us': typeof AboutUsRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/rbi-registration-certificate': typeof RbiRegistrationCertificateRoute
   '/refund-policy': typeof RefundPolicyRoute
+  '/risk-gradation-policy': typeof RiskGradationPolicyRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about-us': typeof AboutUsRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/rbi-registration-certificate': typeof RbiRegistrationCertificateRoute
   '/refund-policy': typeof RefundPolicyRoute
+  '/risk-gradation-policy': typeof RiskGradationPolicyRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/refund-policy'
+  fullPaths:
+    | '/'
+    | '/about-us'
+    | '/privacy-policy'
+    | '/rbi-registration-certificate'
+    | '/refund-policy'
+    | '/risk-gradation-policy'
+    | '/terms-and-conditions'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/refund-policy'
-  id: '__root__' | '/' | '/refund-policy'
+  to:
+    | '/'
+    | '/about-us'
+    | '/privacy-policy'
+    | '/rbi-registration-certificate'
+    | '/refund-policy'
+    | '/risk-gradation-policy'
+    | '/terms-and-conditions'
+  id:
+    | '__root__'
+    | '/'
+    | '/about-us'
+    | '/privacy-policy'
+    | '/rbi-registration-certificate'
+    | '/refund-policy'
+    | '/risk-gradation-policy'
+    | '/terms-and-conditions'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutUsRoute: typeof AboutUsRoute
+  PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  RbiRegistrationCertificateRoute: typeof RbiRegistrationCertificateRoute
   RefundPolicyRoute: typeof RefundPolicyRoute
+  RiskGradationPolicyRoute: typeof RiskGradationPolicyRoute
+  TermsAndConditionsRoute: typeof TermsAndConditionsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -58,6 +131,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about-us': {
+      id: '/about-us'
+      path: '/about-us'
+      fullPath: '/about-us'
+      preLoaderRoute: typeof AboutUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rbi-registration-certificate': {
+      id: '/rbi-registration-certificate'
+      path: '/rbi-registration-certificate'
+      fullPath: '/rbi-registration-certificate'
+      preLoaderRoute: typeof RbiRegistrationCertificateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/refund-policy': {
       id: '/refund-policy'
       path: '/refund-policy'
@@ -65,12 +159,31 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RefundPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/risk-gradation-policy': {
+      id: '/risk-gradation-policy'
+      path: '/risk-gradation-policy'
+      fullPath: '/risk-gradation-policy'
+      preLoaderRoute: typeof RiskGradationPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-and-conditions': {
+      id: '/terms-and-conditions'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof TermsAndConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutUsRoute: AboutUsRoute,
+  PrivacyPolicyRoute: PrivacyPolicyRoute,
+  RbiRegistrationCertificateRoute: RbiRegistrationCertificateRoute,
   RefundPolicyRoute: RefundPolicyRoute,
+  RiskGradationPolicyRoute: RiskGradationPolicyRoute,
+  TermsAndConditionsRoute: TermsAndConditionsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
