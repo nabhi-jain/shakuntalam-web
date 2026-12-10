@@ -103,11 +103,26 @@ function GrievanceRedressalPolicyPage() {
     {
       title: "5. Complaint Handling and Resolution Process",
       numbered: [
-        ["Step 1: Receipt and Registration", "Every complaint received through the available communication channels shall be recorded in the Company's grievance register or complaint management system."],
-        ["Step 2: Acknowledgement", "The Company shall acknowledge receipt of the complaint and provide a complaint reference number, wherever applicable, to help the customer track its status."],
-        ["Step 3: Review and Investigation", "The Grievance Redressal Officer shall review the complaint and coordinate with the relevant department, employee or service provider to investigate the matter. The Company may seek additional information or documents from the customer wherever necessary."],
-        ["Step 4: Resolution", "Based on the investigation, the Company shall take appropriate corrective action and communicate the outcome to the customer. Where the complaint cannot be resolved immediately, the customer shall be informed about the status and the expected time required for resolution."],
-        ["Step 5: Closure", "Once the complaint has been addressed, the Company shall communicate the resolution to the customer and update its complaint records accordingly."],
+        [
+          "Step 1: Receipt and Registration",
+          "Every complaint received through the available communication channels shall be recorded in the Company's grievance register or complaint management system.",
+        ],
+        [
+          "Step 2: Acknowledgement",
+          "The Company shall acknowledge receipt of the complaint and provide a complaint reference number, wherever applicable, to help the customer track its status.",
+        ],
+        [
+          "Step 3: Review and Investigation",
+          "The Grievance Redressal Officer shall review the complaint and coordinate with the relevant department, employee or service provider to investigate the matter. The Company may seek additional information or documents from the customer wherever necessary.",
+        ],
+        [
+          "Step 4: Resolution",
+          "Based on the investigation, the Company shall take appropriate corrective action and communicate the outcome to the customer. Where the complaint cannot be resolved immediately, the customer shall be informed about the status and the expected time required for resolution.",
+        ],
+        [
+          "Step 5: Closure",
+          "Once the complaint has been addressed, the Company shall communicate the resolution to the customer and update its complaint records accordingly.",
+        ],
       ],
     },
     {
@@ -125,10 +140,22 @@ function GrievanceRedressalPolicyPage() {
     {
       title: "7. Escalation Matrix",
       numbered: [
-        ["Level 1 – Customer Support", "Email: support@shakuntlamsecurities.in | Contact Number: 7290830691"],
-        ["Level 2 – Grievance Redressal Officer", "Name: Nisha | Designation: Grievance Redressal Officer | Email: support@shakuntlamsecurities.in | Contact Number: 7290830691"],
-        ["Level 3 – Nodal Officer / Senior Management", "If unresolved or not satisfactory, escalate to the Nodal Officer or designated senior management representative. Name: Nisha | Designation: Nodal Officer | Email: support@shakuntlamsecurities.in | Contact Number: 7290830691"],
-        ["Level 4 – Regulatory Escalation", "Where the Company is covered under the applicable Reserve Bank – Integrated Ombudsman Scheme or another RBI grievance framework, customers may approach the appropriate RBI mechanism. RBI Complaint Management System: https://cms.rbi.org.in/ | RBI Website: https://www.rbi.org.in/"],
+        [
+          "Level 1 – Customer Support",
+          "Email: support@shakuntlamsecurities.in | Contact Number: 7290830691",
+        ],
+        [
+          "Level 2 – Grievance Redressal Officer",
+          "Name: Nisha | Designation: Grievance Redressal Officer | Email: support@shakuntlamsecurities.in | Contact Number: 7290830691",
+        ],
+        [
+          "Level 3 – Nodal Officer / Senior Management",
+          "If unresolved or not satisfactory, escalate to the Nodal Officer or designated senior management representative. Name: Nisha | Designation: Nodal Officer | Email: support@shakuntlamsecurities.in | Contact Number: 7290830691",
+        ],
+        [
+          "Level 4 – Regulatory Escalation",
+          "Where the Company is covered under the applicable Reserve Bank – Integrated Ombudsman Scheme or another RBI grievance framework, customers may approach the appropriate RBI mechanism. RBI Complaint Management System: https://cms.rbi.org.in/ | RBI Website: https://www.rbi.org.in/",
+        ],
       ],
     },
     {
@@ -153,7 +180,8 @@ function GrievanceRedressalPolicyPage() {
     },
     {
       title: "10. Record Keeping and Monitoring",
-      intro: "The Company shall maintain appropriate records of customer complaints, including:",
+      intro:
+        "The Company shall maintain appropriate records of customer complaints, including:",
       items: [
         "Date of receipt of the complaint.",
         "Customer details and complaint reference number.",
@@ -218,7 +246,10 @@ function GrievanceRedressalPolicyPage() {
 
       <article className="mx-auto max-w-5xl px-5 py-12 lg:px-8 lg:py-16">
         <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-          <MessageSquareWarning className="size-3.5 text-primary" aria-hidden="true" />
+          <MessageSquareWarning
+            className="size-3.5 text-primary"
+            aria-hidden="true"
+          />
           Customer Grievance Policy
         </div>
         <h1 className="font-display text-4xl leading-tight sm:text-5xl lg:text-6xl">
@@ -232,10 +263,11 @@ function GrievanceRedressalPolicyPage() {
             45-IA of the Reserve Bank of India Act, 1934.
           </p>
           <p>
-            The Company is committed to providing fair, transparent and efficient
-            services. This Customer Grievance Redressal Policy establishes a
-            structured mechanism for receiving, registering, reviewing and
-            resolving customer complaints in a fair and timely manner.
+            The Company is committed to providing fair, transparent and
+            efficient services. This Customer Grievance Redressal Policy
+            establishes a structured mechanism for receiving, registering,
+            reviewing and resolving customer complaints in a fair and timely
+            manner.
           </p>
         </div>
 

@@ -70,7 +70,6 @@ function RbiRegistrationCertificatePage() {
               <li>
                 Corporate Identification Number (CIN): U74899DL1995PTC071722
               </li>
-              <li>Category of NBFC: [To be updated, if applicable]</li>
             </ul>
           </section>
 
